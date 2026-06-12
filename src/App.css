@@ -182,3 +182,14 @@
     border-right-color: var(--border);
   }
 }
+
+.button{
+  background-color: rgb(44, 3, 245);
+  border: 1px solid salmon;
+  border-radius: 15px;
+  color: rgb(224, 221, 221);
+  padding: 10px 25px;
+  text-align: center;
+  font-size: 15px;
+  cursor: pointer;
+}

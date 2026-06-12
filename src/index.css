@@ -51,12 +51,10 @@
 }
 
 body {
-  margin: 0;
+  margin: 0 auto;
 }
 
 #root {
-  width: 1126px;
-  max-width: 100%;
   margin: 0 auto;
 }
 
